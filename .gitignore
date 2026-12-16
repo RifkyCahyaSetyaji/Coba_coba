@@ -1,8 +1,21 @@
-.env
-.venv/
-__pycache__/
-*.pyc
-db.sqlite3
-staticfiles/
-.vscode/
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# local data & env
+/.data/
+.env*
+!.env.example
+
+# misc
 .DS_Store
+*.pem
+npm-debug.log*
